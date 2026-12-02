@@ -15,3 +15,13 @@ One entry per pull request, newest first: what changed, why, the trade-offs and 
 **Migration notes:** None, backward compatible.
 
 -->
+
+## PR #2: Repair decision reasoning (2026-11-22, Codex)
+
+**What:** Corrected the four T3-UI-01 gates against the original public proposal, retaining both source options per gate and all four open states. Added a dated public landscape inventory and strategic/technical classification.
+
+**Why:** The earlier backfill turned a placement risk into a prohibition, misattributed two suggestions to the source, and overstated cost, timing and authority guarantees. The original table records no recommendations; all four suggestions are the backfill author's.
+
+**Trade-offs:** The full reasoning explicitly carries unknown costs, estimates and dependency evidence rather than supplying unsupported certainty. The inventory identifies older public inputs outside this four-gate repair; classification grants no approval. Independent review is pending.
+
+**Migration notes:** Documentation only. No runtime, stored data or product-rule changes.

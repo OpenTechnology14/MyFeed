@@ -368,3 +368,9 @@ embedded another internal project's full proposal dataset (73 items, implementat
 included) alongside MyFeed's own, which is not appropriate to ship publicly. `PROPOSAL_DASHBOARD.md`,
 `README.md`, and `PROPOSAL_WORK_QUEUE.md` were updated to drop the dead links. MyFeed's own
 Work-view counts table was preserved. No app code, tests, or MyFeed-only documentation changed.
+
+## Decision documentation repair — 2026-11-22 (Codex, PR #2)
+
+Repaired the four open T3-UI-01 gates against public main `128c74a` and prior PR head `eafb79a`; see the same-document inventory and reasoning, plus `docs/TECHNICAL_NOTES.md`'s PR #2 entry. This records documentation work, not product implementation or owner answers.
+
+Local checks: `npm run docs:generate` and `npm run docs:check` pass using existing dependency executables with a temporary external resolution hook; no dependency installation or repository dependency/configuration change. Initial attempts without that hook failed to resolve TypeScript in the isolated checkout. Generated output is unchanged. The proposal passes Prettier; repository-wide Prettier reports the same 19 pre-existing files recorded before this repair. Targeted structure, local-link and whitespace checks are recorded in the repair handoff. Full application verification, browser tests and live/provider checks were not run for this documentation-only change under the scoped documentation policy. Independent review remains pending; nothing was pushed by this repair session.
