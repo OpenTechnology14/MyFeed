@@ -707,8 +707,8 @@ Specify title/body bounds, Unicode handling, empty-field policy, revision confli
 
 ## HOUSEKEEP-DEPENDABOT-01 — Dependency update PRs
 
-**Status:** Approved by owner, 2026-12-02; configuration prepared, activation pending merge. **Kind:** housekeeping.
+**Status:** Setup merged and verified on main, 2026-12-02; security updates enabled/unpaused. **Kind:** housekeeping.
 
 Owner request: check whether Dependabot creates dependency PRs and set it up in every app repo if missing. `.github/dependabot.yml` checks the existing npm manifests and, where present, GitHub Actions each Monday at 09:00 America/New_York. Version PRs are capped at five per ecosystem; minor/patch updates are grouped and majors stay separate. Security alerts and security PRs are enabled independently in repository settings. No auto-merge.
 
-Validation: YAML parse and full supported-manifest directory coverage checked before publication; GitHub updater execution remains post-merge evidence. No application/runtime or dependency-version changes. Rollback: revert this config to stop scheduled version PRs; security settings remain independent. **Next step:** review/merge configuration, then inspect Dependabot update jobs and generated PRs.
+Validation: YAML parse and full supported-manifest directory coverage checked before publication; GitHub updater execution remains post-merge evidence. No application/runtime or dependency-version changes. Rollback: revert this config to stop scheduled version PRs; security settings remain independent. **Next step:** inspect Dependabot update jobs and generated PRs; setup evidence: [PR #3](https://github.com/OpenTechnology14/MyFeed/pull/3).
