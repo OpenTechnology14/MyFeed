@@ -703,3 +703,12 @@ Store local overrides separately from collected provider text. Show an edited in
 Specify title/body bounds, Unicode handling, empty-field policy, revision conflicts, and reset confirmation before building. Re-ingestion can update the collected version while retaining overrides; reset reveals the latest collected version. Unlinking/deleting a feed retains overrides; removing the owning connection removes them. Include overrides in the versioned backup/restore contract without overwriting originals.
 
 **Acceptance:** editing, cancel, original view, and reset work on desktop/mobile with keyboard/focus support; invalid/stale saves fail without data loss. Reload/restart, repeated sync with changed provider text, two linked feeds, read/save state, content warnings, hidden/excluded chat items, source removal during save, and backup/restore are covered with isolated fixtures. Local overrides never change source-derived inclusion, alerts, or digest inputs. Preview edits are in memory only; no remote write, paid call, or live account is needed for local acceptance. Update schema/data/API registries only when implementation exists; entry PATCH now supports revisioned local overlays as well as saved/read flags.
+
+
+## HOUSEKEEP-DEPENDABOT-01 — Dependency update PRs
+
+**Status:** Approved by owner, 2026-12-02; configuration prepared, activation pending merge. **Kind:** housekeeping.
+
+Owner request: check whether Dependabot creates dependency PRs and set it up in every app repo if missing. `.github/dependabot.yml` checks the existing npm manifests and, where present, GitHub Actions each Monday at 09:00 America/New_York. Version PRs are capped at five per ecosystem; minor/patch updates are grouped and majors stay separate. Security alerts and security PRs are enabled independently in repository settings. No auto-merge.
+
+Validation: YAML parse and full supported-manifest directory coverage checked before publication; GitHub updater execution remains post-merge evidence. No application/runtime or dependency-version changes. Rollback: revert this config to stop scheduled version PRs; security settings remain independent. **Next step:** review/merge configuration, then inspect Dependabot update jobs and generated PRs.
