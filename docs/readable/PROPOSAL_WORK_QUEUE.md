@@ -1,5 +1,7 @@
 # Proposal work queue
 
+> **State moved (2026-12-13):** each proposal's status, rank, approval for agent work and open decision gates now live in [`agent-work/`](../../agent-work/README.md), the shared agent-work folder. This file keeps the prose. Change state there, not here.
+
 Created: 2026-10-04. This is the ordered proposal queue for work after the current MyFeed build. It links the [feature inventory](FEATURE_LIST.md), [customization inventory](CUSTOMIZATION_LIST.md), [click matrix](CLICK_MATRIX.md), and [coverage matrix](FEATURE_MATRIX.md). Current implementation and dated evidence remain in [IMPLEMENTATION.md](IMPLEMENTATION.md).
 
 The five current page previews (reader, customization, connections, profile, settings), reader, filtering, source adapters, profile/settings, and manual digest already exist. Their presence does not imply arrangement approval or live verification of every provider. The word/character setting is now implemented with compatible defaults; validation evidence is recorded below. This queue separates new builds, decisions, and verification work so those distinctions remain visible.
