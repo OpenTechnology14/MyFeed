@@ -9,6 +9,16 @@ artifact. Keep this template generic and unfilled; put real content only in the 
 - **PROP ID:** (link back to the exact row in `docs/readable/PROPOSAL_WORK_QUEUE.md`)
 - **Status:** (proposed / in progress / implemented / blocked on owner decision)
 
+## For the owner
+
+- **Feature:** (one plain sentence, at most 30 words, in the owner's own words from the request; match the item's `feature` line in `agent-work/`)
+- **Ambition:** (Small: one feature. Or Ambitious: plainly, what makes it bigger, so it takes longer.)
+- **Wording:** (Your words, from the request. Or Plain summary; your original words were not found.)
+
+## Code notes for agents
+
+Everything below is for agents building it.
+
 ## Problem / context
 
 (What user-facing problem or gap this design addresses. Reference the relevant Product
