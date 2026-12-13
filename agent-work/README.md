@@ -6,7 +6,7 @@ The three JSON files in this folder are the record. Edit them, then run `agent_w
 - Open proposals: 27
 - Ready for agents: 0
 - Awaiting approval: 27
-- Too big for one feature: 1
+- Ambitious (will take longer): 1
 - Open decisions: 0 (blocked: 0)
 - Open human tasks: 0
 
@@ -16,33 +16,33 @@ In rank order. A suggested priority is marked; the owner confirms or changes it.
 
 | Rank | ID | Feature | Priority | Note |
 |---|---|---|---|---|
-| 1 | PROP-001 | Lets you review the five page layouts and record which ones you approve. | - | - |
-| 2 | PROP-002 | Writes down how many words or characters each kind of item shows before it is cut short. | - | - |
-| 3 | PROP-003 | Cuts long items to your chosen length in every reading view, and remembers the setting. | - | - |
-| 4 | PROP-004 | Finishes how drafts, moving between pages, error messages and keyboard use behave. | - | too big: split first |
-| 5 | PROP-005 | Lets you edit and fix a source connection that already exists. | - | - |
-| 6 | PROP-006 | Lets you back up your feeds and restore them, and checks that the saved data is healthy. | - | - |
-| 7 | PROP-007 | Fetches only the new items from each source instead of everything each time. | - | - |
-| 8 | PROP-008 | Tries a failed source update again after a short wait, and shows clearly when a source is not working. | - | - |
-| 9 | PROP-009 | Lets you load older chat messages and see whole conversation threads. | - | - |
-| 10 | PROP-010 | Checks that reading email through a signed-in account works from start to finish. | - | - |
-| 11 | PROP-011 | Checks that reading Rocket.Chat through a signed-in account works from start to finish. | - | - |
-| 12 | PROP-012 | Runs the first set of checks that the version you run on your own computer is ready to release. | - | - |
-| 13 | PROP-013 | Lets you start, stop and update the app on your own computer in one simple step. | - | - |
-| 14 | PROP-014 | Lets you choose whether pictures and videos show, and how big they are. | - | - |
-| 15 | PROP-015 | Lets you set the text size, line spacing and reading width. | - | - |
-| 16 | PROP-016 | Lets you set a different length limit for each kind of item. | - | - |
-| 17 | PROP-017 | Lets you choose how many messages a conversation preview shows. | - | - |
-| 18 | PROP-018 | Lets you review an AI summary request before it runs, and set a spending limit for them. | - | - |
-| 19 | PROP-019 | Loads your saved history a page at a time, so a large history stays quick. | - | - |
-| 20 | PROP-029 | Lets you pick a feed and have AI make a dated summary of it when you ask. | - | - |
-| 21 | PROP-030 | Lets you bring in items from a simple web data feed by choosing which of its fields to show. | - | - |
-| 22 | PROP-031 | Shows the videos and Shorts from a public YouTube channel or playlist in your feed. | - | - |
-| 23 | PROP-033 | Lets you write a post, check where it will go, and send it only when you press send. | - | - |
-| 24 | PROP-034 | Lets you send messages and thread replies to a Rocket.Chat channel. | - | - |
-| 25 | PROP-035 | Lets you publish posts and replies through a Mastodon account. | - | - |
-| 26 | PROP-027 | Puts all setup for posts, alerts and AI in one place, the Connections page. | - | - |
-| 27 | PROP-028 | Lets you edit your own copy of an item while keeping the original as it arrived. | - | - |
+| 1 | PROP-001 | Lets you review the five page layouts and record which ones you approve. | - | summary: requester's words not found |
+| 2 | PROP-002 | Writes down how many words or characters each kind of item shows before it is cut short. | - | summary: requester's words not found |
+| 3 | PROP-003 | Cuts long items to your chosen length in every reading view, and remembers the setting. | - | summary: requester's words not found |
+| 4 | PROP-004 | Finishes how drafts, moving between pages, error messages and keyboard use behave. | - | ambitious: takes longer; summary: requester's words not found |
+| 5 | PROP-005 | Lets you edit and fix a source connection that already exists. | - | summary: requester's words not found |
+| 6 | PROP-006 | Lets you back up your feeds and restore them, and checks that the saved data is healthy. | - | summary: requester's words not found |
+| 7 | PROP-007 | Fetches only the new items from each source instead of everything each time. | - | summary: requester's words not found |
+| 8 | PROP-008 | Tries a failed source update again after a short wait, and shows clearly when a source is not working. | - | summary: requester's words not found |
+| 9 | PROP-009 | Lets you load older chat messages and see whole conversation threads. | - | summary: requester's words not found |
+| 10 | PROP-010 | Checks that reading email through a signed-in account works from start to finish. | - | summary: requester's words not found |
+| 11 | PROP-011 | Checks that reading Rocket.Chat through a signed-in account works from start to finish. | - | summary: requester's words not found |
+| 12 | PROP-012 | Runs the first set of checks that the version you run on your own computer is ready to release. | - | summary: requester's words not found |
+| 13 | PROP-013 | Lets you start, stop and update the app on your own computer in one simple step. | - | summary: requester's words not found |
+| 14 | PROP-014 | Lets you choose whether pictures and videos show, and how big they are. | - | summary: requester's words not found |
+| 15 | PROP-015 | Lets you set the text size, line spacing and reading width. | - | summary: requester's words not found |
+| 16 | PROP-016 | Lets you set a different length limit for each kind of item. | - | summary: requester's words not found |
+| 17 | PROP-017 | Lets you choose how many messages a conversation preview shows. | - | summary: requester's words not found |
+| 18 | PROP-018 | Lets you review an AI summary request before it runs, and set a spending limit for them. | - | summary: requester's words not found |
+| 19 | PROP-019 | Loads your saved history a page at a time, so a large history stays quick. | - | summary: requester's words not found |
+| 20 | PROP-029 | Lets you pick a feed and have AI make a dated summary of it when you ask. | - | summary: requester's words not found |
+| 21 | PROP-030 | Lets you bring in items from a simple web data feed by choosing which of its fields to show. | - | summary: requester's words not found |
+| 22 | PROP-031 | Shows the videos and Shorts from a public YouTube channel or playlist in your feed. | - | summary: requester's words not found |
+| 23 | PROP-033 | Lets you write a post, check where it will go, and send it only when you press send. | - | summary: requester's words not found |
+| 24 | PROP-034 | Lets you send messages and thread replies to a Rocket.Chat channel. | - | summary: requester's words not found |
+| 25 | PROP-035 | Lets you publish posts and replies through a Mastodon account. | - | summary: requester's words not found |
+| 26 | PROP-027 | Configure all posts, alerts and features through Connections first. | - | - |
+| 27 | PROP-028 | Edit a local copy of a collected item from its connection. | - | - |
 
 ## Ready for agents
 
@@ -95,5 +95,5 @@ None.
 | PROP-024 | Hosted operations | Runs the online version’s background jobs and checks it before each release. | deferred | - |
 | PROP-025 | Semantic AI filtering | Lets you turn on AI filters that sort items by meaning, only if you choose to. | deferred | - |
 | PROP-026 | External alert delivery | Sends alerts about the mentions you pick to places you choose, such as email or chat. | deferred | - |
-| PROP-027 | Connection-first setup | Puts all setup for posts, alerts and AI in one place, the Connections page. | in_progress | - |
-| PROP-028 | Edit item | Lets you edit your own copy of an item while keeping the original as it arrived. | in_progress | - |
+| PROP-027 | Connection-first setup | Configure all posts, alerts and features through Connections first. | in_progress | - |
+| PROP-028 | Edit item | Edit a local copy of a collected item from its connection. | in_progress | - |

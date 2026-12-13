@@ -122,6 +122,8 @@ records the checked-in snapshot, local work-request handoff and proof.
 
 ## Maintaining the queue
 
+Every item has two parts. **For the owner:** one plain feature line in the owner's own words from the request, how ambitious it is, and whether the wording is the owner's or a plain summary; it is all the owner reads to approve it, and it matches the item's `feature` line in [`agent-work/`](../../agent-work/README.md). **Code notes for agents:** everything else. An ambitious request is said plainly, not reworded to look small.
+
 Keep proposal IDs stable when order changes. Move status through Proposed → Ready → In progress → Done based on actual work, and record a specific dependency when work waits for input. Before starting an item, name an owner, settle its outstanding decisions, and add any new interaction rows. Do not mark a feature complete solely because its proposal or mock test exists.
 
 Each delivered item updates its feature/customization/click rows, PRODUCT, relevant architecture/integration documentation, and IMPLEMENTATION with the actual checks. Code changes run `npm run verify`; reader/setup/settings changes also run `npm run test:e2e`, followed by the user preview. Schema and API changes update the model/route registries and compatibility evidence. Documentation-only queue changes run generation, synchronization, and link/ID/dependency consistency checks.
@@ -135,6 +137,14 @@ Each delivered item updates its feature/customization/click rows, PRODUCT, relev
 **Next step:** Review the five current page arrangements and record explicit owner approval.
 
 **Label:** Page approval
+
+**For the owner:**
+
+**Feature (PROP-001):** Lets you review the five page layouts and record which ones you approve.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Disposition (2026-10-05):** Waiting for input / conditional scope. User review remains open for the five arrangements; current requested revisions are built. This does not block independent authorized implementation.
 
@@ -158,6 +168,14 @@ Review the running production previews: [connections](http://127.0.0.1:3188/prev
 
 **Label:** Text-limit specification
 
+**For the owner:**
+
+**Feature (PROP-002):** Writes down how many words or characters each kind of item shows before it is cut short.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-04):** Specified in CUST-001; compatible defaults preserved. Optional new-feed default preference remains open.
 
 **Settle the per-item text-size specification.** Type: Specification. Links: CUST-001, FEAT-019, CLICK-036–038.
@@ -173,6 +191,14 @@ Define current-default / Words / Characters modes, numerical bounds and presets,
 **Next step:** Current local slice is recorded as implemented/specified; preserve its acceptance limits.
 
 **Label:** Text-limit implementation
+
+**For the owner:**
+
+**Feature (PROP-003):** Cuts long items to your chosen length in every reading view, and remembers the setting.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-04):** Implemented and locally validated: 42 unit/API tests and 9 browser workflows pass; Unicode, migration, persistence, expansion, Saved/search, and article/chat previews covered. Arrangement review remains open and is not inferred from build authorization.
 
@@ -190,6 +216,14 @@ Add a per-feed setting to `shared/model.ts`, the feed API, Customize, compatible
 
 **Label:** Editing and navigation
 
+**For the owner:**
+
+**Feature (PROP-004):** Finishes how drafts, moving between pages, error messages and keyboard use behave.  
+**Ambition:** Ambitious: it is editing, moving between pages, error messages and keyboard use, so it takes longer.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-04):** Implemented session-retained feed/profile drafts with explicit Discard, unload warning, missing-page/feed recovery, and mobile keyboard/focus behavior. Validated local browser paths; broader release error scenarios stay in PROP-012.
 
 **Finish editing, navigation, error, and keyboard behavior.** Type: Build / verification. Links: FEAT-001, FEAT-013, FEAT-014, FEAT-017, FEAT-018; CLICK-001–006, 024–032, 035.
@@ -205,6 +239,14 @@ Define and implement unsaved-draft behavior when changing feeds, settings sectio
 **Next step:** Current local slice is recorded as implemented/specified; preserve its acceptance limits.
 
 **Label:** Connection repair
+
+**For the owner:**
+
+**Feature (PROP-005):** Lets you edit and fix a source connection that already exists.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-04):** Implemented versioned configuration/credential repair and read-only checks. Explicit reset is required for account/address changes. Local/API and sample-browser checks pass; authenticated live accounts remain separate evidence.
 
@@ -222,6 +264,14 @@ Begin from Connections, retaining the selected source and linked-feed context. A
 
 **Label:** Backup and restore
 
+**For the owner:**
+
+**Feature (PROP-006):** Lets you back up your feeds and restore them, and checks that the saved data is healthy.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-04):** Implemented offline protected backup/restore/content-export command and store/key fail-visible guards. Temporary-directory tests cover round trips, credentials, validation failures, recovery copies, and interrupted restore markers.
 
 **Verified backup, restore, and store recovery.** Type: Build / verification. Links: FEAT-025, FEAT-016.
@@ -237,6 +287,14 @@ Specify a versioned local backup format that preserves the encrypted credential 
 **Next step:** Current local slice is recorded as implemented/specified; preserve its acceptance limits.
 
 **Label:** Incremental ingestion
+
+**For the owner:**
+
+**Feature (PROP-007):** Fetches only the new items from each source instead of everything each time.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-05):** Implemented bounded social/chat/IMAP collection checkpoints, overlap and failed-fetch guards; progress commits with ingestion. Initial collection stays bounded; older history is an explicit action. Public-provider and mocked-account evidence stay separate.
 
@@ -254,6 +312,14 @@ Add per-connection progress/cursor state and adapter-specific incremental fetchi
 
 **Label:** Sync reliability
 
+**For the owner:**
+
+**Feature (PROP-008):** Tries a failed source update again after a short wait, and shows clearly when a source is not working.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-05):** Implemented persisted source failures/backoff, manual immediate retry and recovery health; worker remains opt-in and five-minute regular collection. Failed fetches do not advance checkpoints.
 
 **Retry, backoff, and source-health reporting.** Type: Build. Links: FEAT-027; extends FEAT-010–012.
@@ -269,6 +335,14 @@ Handle transient failures and rate limits with bounded retries/backoff and per-s
 **Next step:** Current local slice is recorded as implemented/specified; preserve its acceptance limits.
 
 **Label:** Chat history
+
+**For the owner:**
+
+**Feature (PROP-009):** Lets you load older chat messages and see whole conversation threads.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-05):** Implemented explicit older pages for Mastodon/Bluesky/Rocket.Chat/IMAP and eligible chronological conversation paging. Retention remains 300 ordinary items per source plus saved items, so remote-history completion does not mean unlimited local retention.
 
@@ -286,6 +360,14 @@ Add bounded older-message/thread fetching on top of source cursors. Show which c
 
 **Label:** Email verification
 
+**For the owner:**
+
+**Feature (PROP-010):** Checks that reading email through a signed-in account works from start to finish.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Disposition (2026-10-05):** Waiting for input / conditional scope. Needs an explicitly configured test mailbox/account for authenticated live read-only verification. IMAP normalization/UID/read-only/size behavior is covered by mocks only.
 
 **Email account verification.** Type: Verification / fixes as needed. Links: FEAT-003, FEAT-005, FEAT-006, FEAT-008; CLICK-007–008, 012–014.
@@ -301,6 +383,14 @@ Use an explicitly configured test mailbox to prove existing IMAP setup, TLS conn
 **Next step:** Configure a dedicated Rocket.Chat read account/public channel and verify room/thread/history boundaries.
 
 **Label:** Rocket.Chat verification
+
+**For the owner:**
+
+**Feature (PROP-011):** Checks that reading Rocket.Chat through a signed-in account works from start to finish.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Disposition (2026-10-05):** Waiting for input / conditional scope. Needs an explicitly configured Rocket.Chat server, channel and account/token for live read-only verification. Request/history/grouping behavior has mocked evidence only.
 
@@ -318,6 +408,14 @@ Use an explicitly configured test account and public channel to verify credentia
 
 **Label:** Local release checks
 
+**For the owner:**
+
+**Feature (PROP-012):** Runs the first set of checks that the version you run on your own computer is ready to release.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-05):** Local automated release gate exercised with isolated stores, provider mocks and browser workflows. Final arrangement review and authenticated live IMAP/Rocket.Chat/paid-AI claims remain separate. See IMPLEMENTATION for the exact final commands and limits.
 
 **First local-release acceptance.** Type: Verification. Links: FEAT-001–019, FEAT-024–028; existing click/feature matrices.
@@ -333,6 +431,14 @@ Close release-critical gaps left in the matrices: fifth-feed/third-source UI lim
 **Next step:** Exercise the managed macOS install/start/stop/update on a clean operator host; login activation is separate opt-in.
 
 **Label:** Local launch and updates
+
+**For the owner:**
+
+**Feature (PROP-013):** Lets you start, stop and update the app on your own computer in one simple step.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-05):** Implemented macOS-managed launch/status/graceful stop/update, protected pre-update backup, explicit login-enable/login-disable commands, and atomic lifecycle locking shared with offline restore. Isolated launch/restart/lock behavior checked; login activation and Linux operation are not claimed as live-verified.
 
@@ -350,6 +456,14 @@ Choose the initial supported platform, then provide a repeatable install/start/s
 
 **Label:** Media controls
 
+**For the owner:**
+
+**Feature (PROP-014):** Lets you choose whether pictures and videos show, and how big they are.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-05):** Implemented per-feed preview media visibility and small/normal/large sizing, per-item reveal and visible unavailable-image fallback.
 
 **Media visibility and sizing.** Type: Optional build. Links: CUST-017, FEAT-020.
@@ -365,6 +479,14 @@ Specify per-feed image visibility and size presets for post/article previews, wi
 **Next step:** Current local slice is recorded as implemented/specified; preserve its acceptance limits.
 
 **Label:** Reading typography
+
+**For the owner:**
+
+**Feature (PROP-015):** Lets you set the text size, line spacing and reading width.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-05):** Implemented 14–24px reading font, 1.2–2.2 spacing and full/medium/narrow width with compatible defaults and mobile checks.
 
@@ -382,6 +504,14 @@ Specify font-size, line-spacing, and reading-width controls and whether they bel
 
 **Label:** Item-type overrides
 
+**For the owner:**
+
+**Feature (PROP-016):** Lets you set a different length limit for each kind of item.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-05):** Implemented post, article/email and chat text overrides; inherit feed/current default/words/characters. Originals and full reading remain accessible.
 
 **Type-specific text-budget overrides.** Type: Optional build. Links: CUST-016, FEAT-020.
@@ -397,6 +527,14 @@ Let posts, article/email previews, and chat previews inherit the feed budget or 
 **Next step:** Current local slice is recorded as implemented/specified; preserve its acceptance limits.
 
 **Label:** Conversation previews
+
+**For the owner:**
+
+**Feature (PROP-017):** Lets you choose how many messages a conversation preview shows.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-05):** Implemented 1–10 eligible chronological preview messages, default 3; full eligible conversation pages remain readable.
 
@@ -414,6 +552,14 @@ Add a bounded per-feed count for messages shown in a collapsed conversation, rep
 
 **Label:** AI generation controls
 
+**For the owner:**
+
+**Feature (PROP-018):** Lets you review an AI summary request before it runs, and set a spending limit for them.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-05):** Implemented explicit input/context review, input/output caps, user-verified rates and per-request spending bound. Exact provider token counting precedes generation; unknown charges keep reserved receipts and require a new manual review. Mocked checks pass; no paid live call was made.
 
 **Manual AI generation review and budget controls.** Type: Optional build / verification. Links: FEAT-030, FEAT-015, CUST-014; CLICK-033–034.
@@ -429,6 +575,14 @@ Configure the processing connection/key/model through Connections first; keep ge
 **Next step:** Current local slice is recorded as implemented/specified; preserve its acceptance limits.
 
 **Label:** History pagination
+
+**For the owner:**
+
+**Feature (PROP-019):** Loads your saved history a page at a time, so a large history stays quick.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-05):** Implemented item-free navigation summaries and bounded retained reader/source/filter/alert/history queries, Unicode revision cursors and stale-page recovery. Complete lens/search/read filters precede paging; synthetic 9500-item fixture and browser paths are checked.
 
@@ -446,6 +600,14 @@ Replace full-workspace item loading where needed with bounded API paging/queryin
 
 **Label:** Provider expansion
 
+**For the owner:**
+
+**Feature (PROP-020):** Adds more services to read from or post to, chosen one at a time.  
+**Ambition:** Ambitious: it is many services, added one at a time, so it takes longer.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Disposition (2026-10-08):** Named API/YouTube/TikTok requests have PROP-030–032, and manual Rocket.Chat/Fediverse posting has PROP-033–035. This umbrella remains for later provider/OAuth read or write choices and their account/application setup; it does not duplicate those items.
 
 **Next provider or OAuth adapter.** Type: Conditional build. Links: FEAT-021.
@@ -461,6 +623,14 @@ Select further provider/account experiences individually, then create an adapter
 **Next step:** Choose whether a hosted edition is wanted; settle identity, tenancy and distribution scope.
 
 **Label:** Hosted edition scope
+
+**For the owner:**
+
+**Feature (PROP-021):** Decides and describes an online version of the app that you would not need to run yourself.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Disposition (2026-10-18):** Waiting for input / conditional scope, docs-only. Needs a hosted-distribution choice and platform/identity/tenancy/plan scope. Current production is local single-user only. The detailed options/tradeoffs writeup is recorded in [docs/proposals/PROPOSAL_HOSTED_MULTI_USER.md](../proposals/PROPOSAL_HOSTED_MULTI_USER.md); no tenancy model, identity provider, or distribution model has been chosen there — it presents options only.
 
@@ -478,6 +648,14 @@ After the local release, decide whether remote/multi-user access is actually nee
 
 **Label:** Hosted identity
 
+**For the owner:**
+
+**Feature (PROP-022):** Adds sign-in and a separate private space for each person in the online version.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Disposition (2026-10-05):** Waiting for input / conditional scope. Conditional on PROP-021: hosted identity and tenant authorization are not implemented in this local edition. Blocked until the owner picks a tenancy model, identity provider, and distribution model in [PROPOSAL_HOSTED_MULTI_USER.md](../proposals/PROPOSAL_HOSTED_MULTI_USER.md).
 
 **Hosted identity and tenant authorization.** Type: Conditional build. Links: FEAT-022.
@@ -493,6 +671,14 @@ Implement authenticated identity and tenant scope for every feed, connection, it
 **Next step:** Requires hosted identity contract; design transactional tenant data, secrets and plans.
 
 **Label:** Hosted data and secrets
+
+**For the owner:**
+
+**Feature (PROP-023):** Stores each person’s data and passwords safely in the online version, with paid plans.  
+**Ambition:** Ambitious: it is storage, passwords and paid plans, so it takes longer.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Disposition (2026-10-05):** Waiting for input / conditional scope. Conditional on PROP-021/022: transactional hosted tenant storage, managed secrets and plans are not implemented.
 
@@ -510,6 +696,14 @@ Move hosted state to transactional durable storage with tenant ownership, constr
 
 **Label:** Hosted operations
 
+**For the owner:**
+
+**Feature (PROP-024):** Runs the online version’s background jobs and checks it before each release.  
+**Ambition:** Ambitious: it is background jobs and checks before each release, so it takes longer.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Disposition (2026-10-05):** Waiting for input / conditional scope. Conditional on PROP-021–023: hosted queue/operations/release gates are not implemented and the local server is not exposed publicly.
 
 **Hosted workers, operations, and release gate.** Type: Conditional build / release. Links: FEAT-022, FEAT-010–012.
@@ -525,6 +719,14 @@ Add a durable ingestion/generation queue with scheduling, retries, ownership, qu
 **Next step:** Decide privacy, exact processing model, costs and review boundary before a real-model semantic classifier (slice 2).
 
 **Label:** Semantic AI filtering
+
+**For the owner:**
+
+**Feature (PROP-025):** Lets you turn on AI filters that sort items by meaning, only if you choose to.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Disposition (2026-10-18):** Slice 1 (offline evaluator) is implemented in `shared/semantic-filter-stub.ts`: a deterministic keyword-rule classifier behind a stub, categorizing entries with a `reasoning` string per decision, gated off by default via the module-level `semanticFilterEnabled` flag (no UI wiring, no network calls, no real model). It is not wired into the reader/pipeline beyond its own tests. Slice 2 — a real ML/LLM classifier — remains conditional scope: waiting for the owner to decide model, input privacy, and spending limits before any model call is added. The current deterministic keyword lens in `shared/pipeline.ts` is unaffected and remains the only lens exercised by the app.
 
@@ -546,6 +748,14 @@ Define a separate semantic-processing option only if requested: explicit scope/o
 
 **Label:** External alert delivery
 
+**For the owner:**
+
+**Feature (PROP-026):** Sends alerts about the mentions you pick to places you choose, such as email or chat.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Disposition (2026-10-18):** Contract + durable outbox + local recording test sink implemented locally. No real external destination exists yet — this is deliberately not wired to any network provider. Needs an owner-selected delivery provider and reviewable destination/payload before anything leaves the machine.
 
 **Update (2026-11-02):** Added a second local adapter, `server/alert-sink-logger.ts` (`createLoggerSinkAdapter`), alongside the existing test-sink. It implements the same `AlertDestinationAdapter` interface and round-trips through the existing outbox unchanged. Unlike the test-sink, it deliberately omits `AlertEvent.excerpt` from what it logs — only delivery metadata (feed/connection/entry ids, handle, source, timestamps) — because excerpt text can originate from IMAP mailbox content (see `shared/alerts.ts`) and a log stream is more exposed than the test-sink's gitignored local file; this keeps the adapter inside CLAUDE.md's "never log... mailbox message contents" boundary. Still no real network provider; the owner-decision gate on provider choice is unchanged.
@@ -566,6 +776,14 @@ No route, UI control or default-feed wiring exists yet; nothing enqueues a real 
 
 **Label:** Connection-first setup
 
+**For the owner:**
+
+**Feature (PROP-027):** Configure all posts, alerts and features through Connections first.  
+**Ambition:** Small: one feature.  
+**Wording:** Your words, from the request.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-05):** Implemented existing source/local-alert/manual-AI setup through Connections with readiness, selected feed and return paths. Compatible AI settings storage is retained; local features do not fabricate an account or consume source slots. Saving configuration has no paid/write effect.
 
 **Configure all posts, alerts, and features through Connections first.** Type: Requested build. Links: FEAT-034, CUST-021, CLICK-042–043; [connection matrix](CONNECTION_MATRIX.md). Dependencies: PROP-001, PROP-005.
@@ -584,6 +802,14 @@ Bring current Settings → AI provider and Customize → mention setup into this
 
 **Label:** AI Pipeline
 
+**For the owner:**
+
+**Feature (PROP-029):** Lets you pick a feed and have AI make a dated summary of it when you ask.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-08):** Implemented the default selected-feed reading-digest profile, persisted instructions, Connections review/run entry, exact instructions/token review and feed-owned output snapshot. Legacy feeds migrate compatibly; generated snapshots are excluded from source inputs. External result import is available through PROP-030. Arbitrary chains/providers, semantic filtering and automated runs are outside this default profile. Paid AI live evidence remains absent. Owner: Codex.
 
 **Default selected-feed processing profile.** Links: FEAT-036, CUST-023, CLICK-057, CONN-014. Dependencies: PROP-018, PROP-027. Configure through Connections, select a custom feed as input, review the eligible originals and context, configure instructions/key/model, and manually run the default summary profile. Expose output as a clearly labeled generated result with input references, model, run date and receipt. A future output destination must be explicit; generated results must not recursively become their own inputs. Keep the existing digest as the compatible first profile rather than claiming it is the entire pipeline.
@@ -600,6 +826,14 @@ Importing an external AI pipeline's already-generated feed is an input source th
 
 **Label:** API source
 
+**For the owner:**
+
+**Feature (PROP-030):** Lets you bring in items from a simple web data feed by choosing which of its fields to show.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-08):** Implemented JSON API source schema/catalog/setup, encrypted bearer or X-prefixed API-key headers, bounded declarative mappings, 100-item pages/three-page operations, explicit older pages and stable item IDs. Mapping changes require explicit data reset; no partial malformed batch is committed. A live public Hacker News JSON read returned 10 initial/repeat items and zero new repeat IDs; authenticated/external AI services remain account-specific evidence. Owner: Codex.
 
 **Read-only JSON API connection.** Links: FEAT-037, CUST-024, CLICK-058, CONN-015. Dependencies: PROP-005, PROP-007, PROP-008. Configure public HTTPS endpoint, optional encrypted bearer/header API key, item-array path and bounded declarative mappings for stable provider ID, title/body, author, date, link and optional media/tags. Use no executable mapper or arbitrary request script. Support a deliberately bounded pagination contract and sanitized check/collection receipts. An external AI pipeline can use this path when it supplies a compatible read endpoint.
@@ -613,6 +847,14 @@ Importing an external AI pipeline's already-generated feed is an input source th
 **Next step:** Configure a user-owned YouTube API key and verify bounded metadata reads and quota errors.
 
 **Label:** YouTube videos and Shorts
+
+**For the owner:**
+
+**Feature (PROP-031):** Shows the videos and Shorts from a public YouTube channel or playlist in your feed.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-08):** Implemented locally with a user-entered encrypted YouTube Data API key, public channel uploads or public/explicit-Shorts playlist configuration, bounded metadata paging, canonical links/thumbnails and duration labels. Mocked adapter fixtures cover normalization and older paging. No YouTube API key, OAuth grant or live request was used; live quota/account proof remains separate. Owner: Codex.
 
@@ -632,6 +874,14 @@ The [YouTube API setup](https://developers.google.com/youtube/v3/getting-started
 
 **Label:** TikTok access and source
 
+**For the owner:**
+
+**Feature (PROP-032):** Finds out whether there is an allowed way to read TikTok before anyone builds it.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-08):** Feasibility decision: unsupported for the current local-only edition; no adapter implemented. No TikTok connection, developer app approval, creator grant, or eligible research access is configured. Owner: Codex.
 
 **Determine the actual eligible product and data access.** Links: FEAT-039, CUST-026, CLICK-060, CONN-017. Source implementation depends on an approved/eligible provider path plus PROP-005, PROP-007, PROP-008. The [Display API](https://developers.tiktok.com/docs/en/display-api-overview) covers an authorized creator's profile/public uploaded videos, and [setup](https://developers.tiktok.com/docs/en/display-api-get-started) requires a developer account, approval for Login Kit and TikTok API products, and the granted `user.info.basic` and `video.list` scopes. [Scope documentation](https://developers.tiktok.com/docs/en/tiktok-api-scopes) and user consent still apply per account. This is not documented access to the user's For You or following recommendation timeline. The [review rules](https://developers.tiktok.com/docs/en/app-review-guidelines) exclude private/personal-use apps and require a developed externally facing website; sandbox work does not prove production eligibility. A business subscription alone does not establish access to the desired timeline. Research Tools have separate [eligibility and approval requirements](https://developers.tiktok.com/products/research-api/), including qualifying non-commercial research affiliation, so [Research API project approval](https://developers.tiktok.com/docs/en/research-api-get-started) is not a fallback commercial reader credential. For this local-only app, Connect must remain visibly unsupported until a user supplies an approved external Display API app plus a consenting creator, or a separately eligible and approved research use case.
@@ -645,6 +895,14 @@ The [YouTube API setup](https://developers.google.com/youtube/v3/getting-started
 **Next step:** Review composer/account/destination behavior; real Send requires explicit user submission.
 
 **Label:** Manual posting composer
+
+**For the owner:**
+
+**Feature (PROP-033):** Lets you write a post, check where it will go, and send it only when you press send.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-08):** Implemented separate writing configuration/credential/check, durable local drafts, exact five-minute review, explicit send and persistent sent/failed/unknown receipts. Reading, saves/checks and AI remain non-publishing. Source slots are unchanged; no write-only kind was added. Pausing blocks sending, source repair disables posting, and disconnect removes drafts/keys while preserving send metadata. Unknown outcomes now support explicit read-only provider reconciliation; missing/mismatched evidence stays locked. Browser simulations and provider mocks pass; no live message was sent. Owner: Codex.
 
@@ -662,6 +920,14 @@ Start with a plain-text/link composer for one explicitly selected destination. K
 
 **Label:** Rocket.Chat posting
 
+**For the owner:**
+
+**Feature (PROP-034):** Lets you send messages and thread replies to a Rocket.Chat channel.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-08):** Implemented writing-user/token identity and joined public-channel checks, text/link sends, same-channel thread replies and strict acknowledgment matching. Conservative local limit is 2000 Unicode code points; actual server permissions/limits remain authoritative. Read-only, broadcast, archived/encrypted channels and private/DM rooms are excluded. Mocked send/reply/duplicate/timeout/lifecycle evidence exists; live account sending remains unverified. Owner: Codex.
 
 **Manual channel messages and thread replies.** Links: FEAT-041, CUST-028, CLICK-063, CONN-019. Dependencies: PROP-033 and a configured writable Rocket.Chat account/channel. Initial scope is text/links in a permitted configured channel, plus a reply bound to that channel's thread root. Display the signed-in sender, server, room and reply target. Do not claim private groups/DMs, impersonated authors, E2E-encrypted rooms, uploads or arbitrary servers are supported by the current public-channel reader.
@@ -678,6 +944,14 @@ The [Rocket.Chat send API](https://developer.rocket.chat/apidocs/send-message) r
 
 **Label:** Fediverse posting
 
+**For the owner:**
+
+**Feature (PROP-035):** Lets you publish posts and replies through a Mastodon account.  
+**Ambition:** Small: one feature.  
+**Wording:** Plain summary; your original words were not found.
+
+**Code notes for agents:** the rest of this entry.
+
 **Status (2026-10-08):** Implemented credential verification and v2 instance limits, text/link posts with explicit unlisted/public/followers-only audience, warning/language and replies to rechecked public/unlisted status IDs. Writing requires appropriate account scopes; duplicate tokens never resend, provider idempotency keys complement durable local receipts, and uncertainty is locked for outcome inspection. Broader Fediverse, direct/private parent replies, media, edits/deletes and scheduling remain outside scope. Mocked proof only; no live publishing. Owner: Codex.
 
 **Manual Mastodon-compatible posts and replies.** Links: FEAT-042, CUST-029, CLICK-064, CONN-020. Dependencies: PROP-033 and an authenticated account granted appropriate write permissions. Configure the posting account/instance separately from any public account being followed. First scope is text/links, explicit audience/visibility, content warning, language and an optional reply target. Resolve instance limits before presenting a valid send. Reply IDs must belong to the destination instance's view of the status; a provider ID from another connection/instance is not blindly reusable. Broader ActivityPub software, direct/private messaging, attachments, boosts, remote edit/delete and scheduling need their own declared support rather than inheriting it from the public reader.
@@ -693,6 +967,14 @@ The [Mastodon status API](https://docs.joinmastodon.org/methods/statuses/#post) 
 **Next step:** Current local slice is recorded as implemented/specified; preserve its acceptance limits.
 
 **Label:** Edit item
+
+**For the owner:**
+
+**Feature (PROP-028):** Edit a local copy of a collected item from its connection.  
+**Ambition:** Small: one feature.  
+**Wording:** Your words, from the request.
+
+**Code notes for agents:** the rest of this entry.
 
 **Status (2026-10-05):** Implemented revisioned source-owned local title/body overlays, original view, cancel/discard and explicit reset; reader/chat shortcuts target the source editor. Re-ingestion/restart/backup preserve overlays and saved/read identities; rules/mentions/AI use originals.
 
