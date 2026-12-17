@@ -7,7 +7,7 @@ The three JSON files in this folder are the record. Edit them, then run `agent_w
 - Ready for agents: 0
 - Awaiting approval: 27
 - Ambitious (will take longer): 1
-- Open decisions: 0 (blocked: 0)
+- Open decisions: 1 (blocked: 0)
 - Open human tasks: 0
 
 ## Awaiting approval
@@ -52,7 +52,9 @@ None.
 
 ## Open decisions
 
-None.
+| ID | Question | Suggested | State | Proposal |
+|---|---|---|---|---|
+| MYFEED-REVIEW-D01 | Accept the suggested answers to all twelve follow-up questions from the MyFeed proposal review? | Accept all | open | - |
 
 ## Open human tasks
 
