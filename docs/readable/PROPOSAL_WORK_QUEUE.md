@@ -142,7 +142,7 @@ Each delivered item updates its feature/customization/click rows, PRODUCT, relev
 
 **Feature (PROP-001):** Lets you review the five page layouts and record which ones you approve.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -172,7 +172,7 @@ Review the running production previews: [connections](http://127.0.0.1:3188/prev
 
 **Feature (PROP-002):** Writes down how many words or characters each kind of item shows before it is cut short.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -196,7 +196,7 @@ Define current-default / Words / Characters modes, numerical bounds and presets,
 
 **Feature (PROP-003):** Cuts long items to your chosen length in every reading view, and remembers the setting.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -220,7 +220,7 @@ Add a per-feed setting to `shared/model.ts`, the feed API, Customize, compatible
 
 **Feature (PROP-004):** Finishes how drafts, moving between pages, error messages and keyboard use behave.  
 **Ambition:** Ambitious: it is editing, moving between pages, error messages and keyboard use, so it takes longer.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -244,7 +244,7 @@ Define and implement unsaved-draft behavior when changing feeds, settings sectio
 
 **Feature (PROP-005):** Lets you edit and fix a source connection that already exists.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -268,7 +268,7 @@ Begin from Connections, retaining the selected source and linked-feed context. A
 
 **Feature (PROP-006):** Lets you back up your feeds and restore them, and checks that the saved data is healthy.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -292,7 +292,7 @@ Specify a versioned local backup format that preserves the encrypted credential 
 
 **Feature (PROP-007):** Fetches only the new items from each source instead of everything each time.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -316,7 +316,7 @@ Add per-connection progress/cursor state and adapter-specific incremental fetchi
 
 **Feature (PROP-008):** Tries a failed source update again after a short wait, and shows clearly when a source is not working.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -340,7 +340,7 @@ Handle transient failures and rate limits with bounded retries/backoff and per-s
 
 **Feature (PROP-009):** Lets you load older chat messages and see whole conversation threads.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -364,7 +364,7 @@ Add bounded older-message/thread fetching on top of source cursors. Show which c
 
 **Feature (PROP-010):** Checks that reading email through a signed-in account works from start to finish.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -388,7 +388,7 @@ Use an explicitly configured test mailbox to prove existing IMAP setup, TLS conn
 
 **Feature (PROP-011):** Checks that reading Rocket.Chat through a signed-in account works from start to finish.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -412,7 +412,7 @@ Use an explicitly configured test account and public channel to verify credentia
 
 **Feature (PROP-012):** Runs the first set of checks that the version you run on your own computer is ready to release.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -436,7 +436,7 @@ Close release-critical gaps left in the matrices: fifth-feed/third-source UI lim
 
 **Feature (PROP-013):** Lets you start, stop and update the app on your own computer in one simple step.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -460,7 +460,7 @@ Choose the initial supported platform, then provide a repeatable install/start/s
 
 **Feature (PROP-014):** Lets you choose whether pictures and videos show, and how big they are.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -484,7 +484,7 @@ Specify per-feed image visibility and size presets for post/article previews, wi
 
 **Feature (PROP-015):** Lets you set the text size, line spacing and reading width.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -508,7 +508,7 @@ Specify font-size, line-spacing, and reading-width controls and whether they bel
 
 **Feature (PROP-016):** Lets you set a different length limit for each kind of item.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -532,7 +532,7 @@ Let posts, article/email previews, and chat previews inherit the feed budget or 
 
 **Feature (PROP-017):** Lets you choose how many messages a conversation preview shows.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -556,7 +556,7 @@ Add a bounded per-feed count for messages shown in a collapsed conversation, rep
 
 **Feature (PROP-018):** Lets you review an AI summary request before it runs, and set a spending limit for them.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -580,7 +580,7 @@ Configure the processing connection/key/model through Connections first; keep ge
 
 **Feature (PROP-019):** Loads your saved history a page at a time, so a large history stays quick.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -604,7 +604,7 @@ Replace full-workspace item loading where needed with bounded API paging/queryin
 
 **Feature (PROP-020):** Adds more services to read from or post to, chosen one at a time.  
 **Ambition:** Ambitious: it is many services, added one at a time, so it takes longer.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -628,7 +628,7 @@ Select further provider/account experiences individually, then create an adapter
 
 **Feature (PROP-021):** Decides and describes an online version of the app that you would not need to run yourself.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -652,7 +652,7 @@ After the local release, decide whether remote/multi-user access is actually nee
 
 **Feature (PROP-022):** Adds sign-in and a separate private space for each person in the online version.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -676,7 +676,7 @@ Implement authenticated identity and tenant scope for every feed, connection, it
 
 **Feature (PROP-023):** Stores each person’s data and passwords safely in the online version, with paid plans.  
 **Ambition:** Ambitious: it is storage, passwords and paid plans, so it takes longer.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -700,7 +700,7 @@ Move hosted state to transactional durable storage with tenant ownership, constr
 
 **Feature (PROP-024):** Runs the online version’s background jobs and checks it before each release.  
 **Ambition:** Ambitious: it is background jobs and checks before each release, so it takes longer.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -724,7 +724,7 @@ Add a durable ingestion/generation queue with scheduling, retries, ownership, qu
 
 **Feature (PROP-025):** Lets you turn on AI filters that sort items by meaning, only if you choose to.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -752,7 +752,7 @@ Define a separate semantic-processing option only if requested: explicit scope/o
 
 **Feature (PROP-026):** Sends alerts about the mentions you pick to places you choose, such as email or chat.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -806,7 +806,7 @@ Bring current Settings → AI provider and Customize → mention setup into this
 
 **Feature (PROP-029):** Lets you pick a feed and have AI make a dated summary of it when you ask.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -830,7 +830,7 @@ Importing an external AI pipeline's already-generated feed is an input source th
 
 **Feature (PROP-030):** Lets you bring in items from a simple web data feed by choosing which of its fields to show.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -852,7 +852,7 @@ Importing an external AI pipeline's already-generated feed is an input source th
 
 **Feature (PROP-031):** Shows the videos and Shorts from a public YouTube channel or playlist in your feed.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -878,7 +878,7 @@ The [YouTube API setup](https://developers.google.com/youtube/v3/getting-started
 
 **Feature (PROP-032):** Finds out whether there is an allowed way to read TikTok before anyone builds it.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -900,7 +900,7 @@ The [YouTube API setup](https://developers.google.com/youtube/v3/getting-started
 
 **Feature (PROP-033):** Lets you write a post, check where it will go, and send it only when you press send.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -924,7 +924,7 @@ Start with a plain-text/link composer for one explicitly selected destination. K
 
 **Feature (PROP-034):** Lets you send messages and thread replies to a Rocket.Chat channel.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 
@@ -948,7 +948,7 @@ The [Rocket.Chat send API](https://developer.rocket.chat/apidocs/send-message) r
 
 **Feature (PROP-035):** Lets you publish posts and replies through a Mastodon account.  
 **Ambition:** Small: one feature.  
-**Wording:** Plain summary; your original words were not found.
+**Wording:** Plain summary, accepted by you on 2026-12-22.
 
 **Code notes for agents:** the rest of this entry.
 

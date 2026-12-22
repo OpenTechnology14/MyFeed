@@ -1,6 +1,77 @@
 {
   "schema": "agent-work/1",
   "project": "MyFeed",
-  "updated": "2026-12-13",
-  "tasks": []
+  "updated": "2026-12-22",
+  "tasks": [
+    {
+      "id": "MYFEED-HT-01",
+      "title": "Look over the five MyFeed page layouts and say which you approve",
+      "priority": "P2",
+      "difficulty": "easy",
+      "state": "open",
+      "parent": "PROP-001",
+      "start_here": true,
+      "created": "2026-12-22"
+    },
+    {
+      "id": "MYFEED-HT-02",
+      "title": "Check email reading in MyFeed with a real test mailbox",
+      "priority": "P3",
+      "difficulty": "medium",
+      "state": "open",
+      "parent": "PROP-010",
+      "start_here": false,
+      "created": "2026-12-22"
+    },
+    {
+      "id": "MYFEED-HT-03",
+      "title": "Check Rocket.Chat reading in MyFeed with a real test account",
+      "priority": "P3",
+      "difficulty": "medium",
+      "state": "open",
+      "parent": "PROP-011",
+      "start_here": false,
+      "created": "2026-12-22"
+    },
+    {
+      "id": "MYFEED-HT-04",
+      "title": "Check an AI summary in MyFeed with your own AI key and a small spending limit",
+      "priority": "P3",
+      "difficulty": "medium",
+      "state": "open",
+      "parent": "PROP-018",
+      "start_here": false,
+      "created": "2026-12-22"
+    },
+    {
+      "id": "MYFEED-HT-05",
+      "title": "Check YouTube channel reading in MyFeed with your own YouTube key",
+      "priority": "P3",
+      "difficulty": "medium",
+      "state": "open",
+      "parent": "PROP-031",
+      "start_here": false,
+      "created": "2026-12-22"
+    },
+    {
+      "id": "MYFEED-HT-06",
+      "title": "Send one test message from MyFeed to a Rocket.Chat channel you own",
+      "priority": "P3",
+      "difficulty": "medium",
+      "state": "open",
+      "parent": "PROP-034",
+      "start_here": false,
+      "created": "2026-12-22"
+    },
+    {
+      "id": "MYFEED-HT-07",
+      "title": "Publish one test post from MyFeed to a Mastodon account you own",
+      "priority": "P3",
+      "difficulty": "medium",
+      "state": "open",
+      "parent": "PROP-035",
+      "start_here": false,
+      "created": "2026-12-22"
+    }
+  ]
 }
