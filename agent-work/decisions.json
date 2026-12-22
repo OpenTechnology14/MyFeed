@@ -1,0 +1,18 @@
+{
+  "schema": "agent-work/1",
+  "project": "MyFeed",
+  "updated": "2026-12-22",
+  "decisions": [
+    {
+      "id": "MYFEED-REVIEW-D01",
+      "question": "Accept the suggested answers to all twelve follow-up questions from the MyFeed proposal review?",
+      "suggested": "Accept all",
+      "state": "answered",
+      "proposal": null,
+      "reasoning": "docs/proposals/REVIEW-2026-12-17.md#follow-up-questions",
+      "blocks": [],
+      "answer": "Accept all",
+      "answered_on": "2026-12-22"
+    }
+  ]
+}
